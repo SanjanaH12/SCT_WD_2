@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background: #bb7689be;
+  color: #120e0e;
+}
+
+#display {
+  font-size: 3em;
+  margin: 20px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#laps {
+  margin-top: 20px;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.lap {
+  border-bottom: 1px solid #444;
+  padding: 5px;
+}
+
+.start { background: #28a745; color: #fff; }
+.pause { background: #ffc107; color: #000; }
+.reset { background: #dc3545; color: #fff; }
+.lapBtn { background: #007bff; color: #fff; }
